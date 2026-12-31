@@ -48,11 +48,13 @@
 
 ## Open source
 
-We build the tools we use with our clients, and share them.
+We build the tools we use with our clients, and share them. Three plugins for [Claude Code](https://code.claude.com/docs), presented on [their site](https://c18t-com.github.io/skills/):
 
-| Project | What it does |
+| Plugin | What it does |
 | --- | --- |
-| [**pr-review**](https://github.com/c18t-com/pr-review) | Review a GitHub PR with your agent, in a local page: a reading order, checked behaviour, findings you can trust, and nothing posted before your click. [Try the demo →](https://c18t-com.github.io/pr-review/demo/) |
+| [**ai-node-factory**](https://github.com/c18t-com/skills/tree/main/plugins/ai-node-factory) | Draw a workflow, or describe it, and Claude follows it step by step. What a step does not allow is refused. |
+| [**review-diff**](https://github.com/c18t-com/skills/tree/main/plugins/review-diff) | A complete review of a change, topic by topic, with the serious findings then checked by tests. |
+| [**pr-review**](https://github.com/c18t-com/skills/tree/main/plugins/pr-review) | A pull request told in scenes, in plain words, in a local page. Nothing is posted before your click. [Try the demo →](https://c18t-com.github.io/skills/demo/) |
 
 ## Built from scratch, by us
 
