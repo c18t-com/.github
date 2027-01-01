@@ -48,13 +48,14 @@
 
 ## Open source
 
-We build the tools we use with our clients, and share them. Three plugins for [Claude Code](https://code.claude.com/docs), presented on [their site](https://c18t-com.github.io/skills/):
+We build the tools we use with our clients, and share them. Four plugins for [Claude Code](https://code.claude.com/docs), presented on [their site](https://c18t-com.github.io/skills/):
 
 | Plugin | What it does |
 | --- | --- |
 | [**ai-node-factory**](https://github.com/c18t-com/skills/tree/main/plugins/ai-node-factory) | Draw a workflow, or describe it, and Claude follows it step by step. What a step does not allow is refused. |
 | [**review-diff**](https://github.com/c18t-com/skills/tree/main/plugins/review-diff) | A complete review of a change, topic by topic, with the serious findings then checked by tests. |
 | [**pr-review**](https://github.com/c18t-com/skills/tree/main/plugins/pr-review) | A pull request told in scenes, in plain words, in a local page. Nothing is posted before your click. [Try the demo →](https://c18t-com.github.io/skills/demo/) |
+| [**split-feature**](https://github.com/c18t-com/skills/tree/main/plugins/split-feature) | Describe a feature: a program leads the interview, the spec and the split into tickets of the right size. No ticket shipped alone breaks what already works. |
 
 ## Built from scratch, by us
 
